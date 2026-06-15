@@ -1,0 +1,14 @@
+[
+  {
+    "username": "Mohiuddin",
+    "password_hash": "785f86cadec28c4ec8333a672b081e97d2ab6b00c520c37e0c6a514c9298ca82",
+    "salt": "5f81c61ee1efd6e9682fec68816ca1b3e660e39005448804f0d33fe213233453",
+    "created_at": "2026-06-15T17:58:56.349101+00:00"
+  },
+  {
+    "username": "Saima",
+    "password_hash": "470d7cfdb1733dd720dc2a921364eb16eae52dc960967125c6af808c6284db4c",
+    "salt": "5a2aac280eed087c2c653a0afc1191cd47ac39ba78768eb825515cc4e1a2de19",
+    "created_at": "2026-06-15T17:59:52.297937+00:00"
+  }
+]

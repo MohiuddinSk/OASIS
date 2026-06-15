@@ -1,0 +1,50 @@
+[
+  {
+    "username": "Mohiuddin",
+    "weight_kg": 80.0,
+    "height_m": 1.67,
+    "bmi": 28.69,
+    "category": "Overweight",
+    "timestamp": "2026-06-15T17:51:25.152559+00:00"
+  },
+  {
+    "username": "Mohiuddin",
+    "weight_kg": 74.0,
+    "height_m": 1.67,
+    "bmi": 26.53,
+    "category": "Overweight",
+    "timestamp": "2026-06-15T17:51:35.680650+00:00"
+  },
+  {
+    "username": "Saima",
+    "weight_kg": 90.0,
+    "height_m": 1.67,
+    "bmi": 32.27,
+    "category": "Obese",
+    "timestamp": "2026-06-15T17:51:52.064421+00:00"
+  },
+  {
+    "username": "Saima",
+    "weight_kg": 98.0,
+    "height_m": 1.67,
+    "bmi": 35.14,
+    "category": "Obese",
+    "timestamp": "2026-06-15T17:52:02.864655+00:00"
+  },
+  {
+    "username": "Mohiuddin",
+    "weight_kg": 70.0,
+    "height_m": 1.7,
+    "bmi": 24.22,
+    "category": "Normal weight",
+    "timestamp": "2026-06-15T17:55:20.151504+00:00"
+  },
+  {
+    "username": "Mohiuddin",
+    "weight_kg": 80.0,
+    "height_m": 1.7,
+    "bmi": 27.68,
+    "category": "Overweight",
+    "timestamp": "2026-06-15T17:59:21.990675+00:00"
+  }
+]
