@@ -1,4 +1,4 @@
-# OASIS - BMI Calculator
+# BMI Calculator
 
 A comprehensive Body Mass Index (BMI) calculator application with both command-line and graphical user interfaces. OASIS provides user authentication, data storage, and BMI visualization features.
 
